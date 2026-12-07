@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f0f5;
+            text-align: center;
+        }
+
+        h1 {
+            color: #222;
+            margin-top: 30px;
+        }
+
+        .container {
+            width: 320px;
+            margin: 30px auto;
+            padding: 25px;
+            background-color: #d9f0df;
+            border: 1px solid #aaa;
+            border-radius: 12px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-size: 16px;
+        }
+
+        input {
+            width: 90%;
+            padding: 9px;
+            margin-top: 8px;
+            border: 1px solid #777;
+            border-radius: 6px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 25px;
+            background-color: #d63384;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #ad2167;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <div class="container">
+
+        <form id="registrationForm">
+
+            <label>Name:</label>
+            <input type="text" id="name" required>
+
+            <label>Email:</label>
+            <input type="email" id="email" required>
+
+            <label>Age:</label>
+            <input type="number" id="age" min="1" max="100" required>
+
+            <label>Course:</label>
+            <input type="text" id="course" required>
+
+            <label>Password:</label>
+            <input type="password" id="password" required>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+    </div>
+
+    <script>
+        document.getElementById("registrationForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            let name = document.getElementById("name").value;
+
+            alert("Registration Successful! Welcome " + name);
+
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
